@@ -1,6 +1,6 @@
 {
  "api": "https://script.google.com/macros/s/AKfycbwfvueeAWS5888fns4bmCOc335OEJ-DAfepPFJrP_V2WTMatrU79B8L1QPtjpy1rsH0/exec",
- "updated": "2026-12-04 12:55",
+ "updated": "2026-12-07 12:55",
  "courses": {
   "LT214P007": {
    "title": "CEMIS-II設計管理作業實務班 第007期",
@@ -189,6 +189,126 @@
      "label": "11/11（三）",
      "lunch": true,
      "dinner": false
+    }
+   ]
+  },
+  "LT153P034": {
+   "title": "客網新進人員訓練班 第034期",
+   "days": [
+    {
+     "label": "11/23（一）",
+     "lunch": true,
+     "dinner": true
+    },
+    {
+     "label": "11/24（二）",
+     "lunch": true,
+     "dinner": true
+    },
+    {
+     "label": "11/25（三）",
+     "lunch": true,
+     "dinner": true
+    },
+    {
+     "label": "11/26（四）",
+     "lunch": true,
+     "dinner": true
+    },
+    {
+     "label": "11/27（五）",
+     "lunch": true,
+     "dinner": true
+    },
+    {
+     "label": "11/30（一）",
+     "lunch": true,
+     "dinner": true
+    },
+    {
+     "label": "12/1（二）",
+     "lunch": true,
+     "dinner": true
+    },
+    {
+     "label": "12/2（三）",
+     "lunch": true,
+     "dinner": true
+    },
+    {
+     "label": "12/3（四）",
+     "lunch": true,
+     "dinner": true
+    },
+    {
+     "label": "12/4（五）",
+     "lunch": true,
+     "dinner": true
+    },
+    {
+     "label": "12/7（一）",
+     "lunch": true,
+     "dinner": true
+    },
+    {
+     "label": "12/8（二）",
+     "lunch": true,
+     "dinner": true
+    },
+    {
+     "label": "12/9（三）",
+     "lunch": true,
+     "dinner": true
+    },
+    {
+     "label": "12/10（四）",
+     "lunch": true,
+     "dinner": true
+    },
+    {
+     "label": "12/11（五）",
+     "lunch": true,
+     "dinner": true
+    },
+    {
+     "label": "12/14（一）",
+     "lunch": true,
+     "dinner": true
+    },
+    {
+     "label": "12/15（二）",
+     "lunch": true,
+     "dinner": true
+    },
+    {
+     "label": "12/16（三）",
+     "lunch": true,
+     "dinner": true
+    },
+    {
+     "label": "12/17（四）",
+     "lunch": true,
+     "dinner": true
+    },
+    {
+     "label": "12/18（五）",
+     "lunch": true,
+     "dinner": true
+    },
+    {
+     "label": "12/21（一）",
+     "lunch": true,
+     "dinner": true
+    },
+    {
+     "label": "12/22（二）",
+     "lunch": true,
+     "dinner": true
+    },
+    {
+     "label": "12/23（三）",
+     "lunch": true,
+     "dinner": true
     }
    ]
   }
