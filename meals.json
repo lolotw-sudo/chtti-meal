@@ -1,6 +1,6 @@
 {
  "api": "https://script.google.com/macros/s/AKfycbwfvueeAWS5888fns4bmCOc335OEJ-DAfepPFJrP_V2WTMatrU79B8L1QPtjpy1rsH0/exec",
- "updated": "2026-12-21 12:55",
+ "updated": "2026-12-22 09:02",
  "courses": {
   "LT214P007": {
    "title": "CEMIS-II設計管理作業實務班 第007期",
@@ -28,16 +28,6 @@
     {
      "label": "11/20（五）",
      "lunch": true,
-     "dinner": false
-    }
-   ]
-  },
-  "LD360P001": {
-   "title": "電信管理法與建築空間設計規範研習班 第001期",
-   "days": [
-    {
-     "label": "11/27（五）",
-     "lunch": false,
      "dinner": false
     }
    ]
